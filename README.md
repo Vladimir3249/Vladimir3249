@@ -81,8 +81,8 @@
 <br>
 
 ## 🎒 Образование
-[<img src="/diploma-with-number_ru.png" width="280px" hspace="10px" alt="Диплом»">](https://raw.githubusercontent.com/German-D/German-D/refs/heads/main/diploma-with-number_ru.png)
-[<img src="/Letter12.png" width="280px" hspace="10px" alt="Рекомендательное письмо»">](https://raw.githubusercontent.com/German-D/German-D/main/Letter12.png)
+[<img src="/diploma-with-number_ru.png" width="280px" hspace="10px" alt="Диплом»">]([https://raw.githubusercontent.com/German-D/German-D/refs/heads/main/diploma-with-number_ru.png](https://github.com/Vladimir3249/Vladimir3249/blob/main/%D0%A1%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%20%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8F%20Middle%20%D0%A0%D0%A3%D0%A1%D0%A1.png))
+[<img src="/Letter12.png" width="280px" hspace="10px" alt="Рекомендательное письмо»">]([https://raw.githubusercontent.com/German-D/German-D/main/Letter12.png](https://github.com/Vladimir3249/Vladimir3249/blob/main/%D0%A1%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%20%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8F%20Middle%20%D0%90%D0%9D%D0%93%D0%9B.png))
 
 <br>
 <br>
