@@ -18,6 +18,12 @@
 - расти вместе с командой;
 - стать тестировщиком, которому команда доверяет проверку перед релизом.
 
+### 📫 Как связаться
+
+- 📧 Email: curinnoivova@yandex.ru
+- 💬 Telegram: @i50_k_v_symke
+- 📄 Резюме: https://spb.hh.ru/resume/2754ec48ff1153d35d0039ed1f65304e623968?hhtmFrom=profile
+
 ## 📊 Статистика
 
 ![](https://github-readme-stats.vercel.app/api?hide_rank=true&hide=issues,contribs&show_icons=true&locale=en&langs_count=8&card_width=320&username=Vladimir3249
