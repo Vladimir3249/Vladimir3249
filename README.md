@@ -1,21 +1,6 @@
 ## Привет！ 👋
 Меня зовут Владимир, я QA Engineer.
 
-## 📊 Статистика
-
-![](https://github-readme-stats.vercel.app/api?hide_rank=true&hide=issues,contribs&show_icons=true&locale=en&langs_count=8&card_width=320&username=Vladimir3249
-)
-![](https://github-readme-stats.vercel.app/api/top-langs/?layout=donut&langs_count=6&hide_progress=true&username=Vladimir3249
-)
-
-<!-- Выбор темы ↑↑: https://github.com/anuraghazra/github-readme-stats/blob/master/themes/README.md --> 
-<!-- Настройка отображения ↑↑: https://github.com/anuraghazra/github-readme-stats/ --> 
-
-![](https://github-readme-activity-graph.vercel.app/graph?&theme=minimal&username=Vladimir3249
-)
-
-<!-- Выбор темы ↑↑: https://github.com/Ashutosh00710/github-readme-activity-graph/blob/main/THEMES.md --> 
-
 ### 👩‍💻 Обо мне:
 
 Мне интересно находить места, где вроде бы рабочая функция ломается от неожиданного действия.
@@ -32,6 +17,21 @@
 - научиться лучше расставлять приоритеты в проверках;
 - расти вместе с командой;
 - стать тестировщиком, которому команда доверяет проверку перед релизом.
+
+## 📊 Статистика
+
+![](https://github-readme-stats.vercel.app/api?hide_rank=true&hide=issues,contribs&show_icons=true&locale=en&langs_count=8&card_width=320&username=Vladimir3249
+)
+![](https://github-readme-stats.vercel.app/api/top-langs/?layout=donut&langs_count=6&hide_progress=true&username=Vladimir3249
+)
+
+<!-- Выбор темы ↑↑: https://github.com/anuraghazra/github-readme-stats/blob/master/themes/README.md --> 
+<!-- Настройка отображения ↑↑: https://github.com/anuraghazra/github-readme-stats/ --> 
+
+![](https://github-readme-activity-graph.vercel.app/graph?&theme=minimal&username=Vladimir3249
+)
+
+<!-- Выбор темы ↑↑: https://github.com/Ashutosh00710/github-readme-activity-graph/blob/main/THEMES.md --> 
 
 <br>
 
